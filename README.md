@@ -1,9 +1,13 @@
-<a href="https://jeremysean.dev"><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/name-narrow-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/name-narrow-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/name-dark.svg">
-  <img src="assets/name-light.svg" alt="Jeremy Sean, written in the DNA letters A, C, G and T" width="100%">
-</picture></a>
+<p align="center">
+  <a href="https://jeremysean.dev">
+    <picture>
+      <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/name-narrow-dark.svg">
+      <source media="(max-width: 600px)" srcset="assets/name-narrow-light.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/name-dark.svg">
+      <img src="assets/name-light.svg" alt="Jeremy Sean, written in the DNA letters A, C, G and T" width="100%">
+    </picture>
+  </a>
+</p>
 
 <p align="center">
   Bioinformatics at <a href="https://www.kalbe.co.id/en">Kalbe Farma</a> and Computer Science at <a href="https://binus.ac.id/">BINUS University</a>, Indonesia.<br>
